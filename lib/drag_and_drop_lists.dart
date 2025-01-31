@@ -320,7 +320,7 @@ class DragAndDropLists extends StatefulWidget {
     this.listInnerDecoration,
     this.listDivider,
     this.listDividerOnLastChild = true,
-    this.listPadding,
+    this.listPadding = const EdgeInsets.all(4.0),
     this.contentsWhenEmpty,
     this.listWidth = double.infinity,
     this.lastItemTargetHeight = 20,
